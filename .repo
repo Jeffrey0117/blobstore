@@ -1,0 +1,13 @@
+{
+  "repo": 1,
+  "name": "blobstore",
+  "what": "Content-addressed object store for parasite apps (box disk + CF edge)",
+  "kind": "service",
+  "work": {
+    "run": "npm start"
+  },
+  "box": {
+    "node": "22",
+    "start": "node server.js"
+  }
+}
